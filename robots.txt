@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: [CONFIRM: https://your-domain.pages.dev/sitemap.xml]
